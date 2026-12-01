@@ -1,6 +1,6 @@
 
 # EX 2A Assign Cookies using Greedy Algorithm. 
-## DATE:
+## DATE:17.10.2026
 ## AIM:
 To Write a Java program for the following Constraints.
 Assume you are an awesome parent and want to give your children some cookies. But, you should give each child at most one cookie.
@@ -69,4 +69,4 @@ public class AssignCookies {
 
 
 ## Result:
-The program successfully print all the numbers from 1 to N. 
+The program successfully implemented and the expected output is verified.
